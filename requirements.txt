@@ -1,0 +1,7 @@
+requests
+feedparser
+tabulate
+colorama
+python-dotenv
+sumy
+schedule
